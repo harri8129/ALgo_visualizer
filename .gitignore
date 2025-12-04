@@ -1,0 +1,9 @@
+# Vite
+.vite/
+dist/
+
+# Node
+node_modules/
+
+# Backend
+venv/
